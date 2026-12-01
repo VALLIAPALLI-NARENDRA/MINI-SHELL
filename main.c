@@ -1,6 +1,6 @@
 /*
-Name - Ramesh Pandhare
-Date - 31/10/26
+Name - VALLIAPALLI NARENDRA
+Date - 01/12/26
 Description - MiniShell (msh) is a minimal UNIX-style shell implemented in C.
               It supports external command execution, built-in commands, pipes, job control, and signal handling.
               The project demonstrates core Linux system programming concepts.

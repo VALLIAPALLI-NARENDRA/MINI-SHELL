@@ -144,7 +144,6 @@ This project demonstrates understanding of:
 AUTHOR
 --------------------------------------------------
 
-Name   : Ramesh Pandhare
-GitHub : https://github.com/ramesh330/Minishell
+Name   : VALLIAPALLI NARENDRA
 
 --------------------------------------------------
